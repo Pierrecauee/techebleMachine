@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visão Computacional - Reconhecimento de Gestos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IA de Reconhecimento Gestual</h1>
+        </header>
+
+        <main>
+            <button type="button" id="btn-iniciar" onclick="init()">Iniciar Câmera e IA</button>
+            
+            <div id="webcam-container"></div>
+            
+            <div id="label-container" class="status-padrao">Aguardando IA...</div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>

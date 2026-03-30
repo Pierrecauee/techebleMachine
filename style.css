@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #1e293b;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+button {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background-color: #0284c7;
+    color: white;
+}
+
+#webcam-container {
+    margin: 25px auto;
+    border: 4px solid #334155;
+    border-radius: 12px;
+    background-color: #000;
+    width: 350px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+#label-container {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 8px;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+/* Cores para cada gesto */
+.status-padrao { background-color: #334155; color: #94a3b8; }
+.gesto-joinha { background-color: #22c55e; color: white; }
+.gesto-aberta { background-color: #ef4444; color: white; }
+.gesto-fechada { background-color: #f59e0b; color: white; }
+.gesto-coracao { background-color: #a855f7; color: white; }
